@@ -12,10 +12,6 @@
 
 ---
 
-## Sobre mí
-
-Soy **Adam El Achoui**. Me gusta crear proyectos prácticos, probar ideas nuevas y convertir pequeños experimentos en herramientas útiles para Windows, Android, audio y la web.
-
 ## Proyectos
 
 - [ChouiUI GIF Converter](https://github.com/Achoui/ChouiUI-GIF-Converter): convierte GIF en paquetes `.mcpack` para Minecraft Bedrock.
