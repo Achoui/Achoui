@@ -84,12 +84,9 @@ Soy **Adam El Achoui**. Me gusta convertir ideas prácticas en herramientas real
 
 <div align="center">
 
-<a href="https://github.com/Achoui">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Achoui&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=radical&title_color=ff3cac&icon_color=2b86c5&text_color=d9d5ea&bg_color=09090f" alt="Estadísticas de GitHub de Achoui" />
-</a>
-<a href="https://github.com/Achoui">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Achoui&layout=compact&hide_border=true&langs_count=8&theme=radical&title_color=ff3cac&text_color=d9d5ea&bg_color=09090f" alt="Lenguajes más usados por Achoui" />
-</a>
+<a href="https://github.com/Achoui?tab=repositories"><img src="https://img.shields.io/github/repos/Achoui?style=for-the-badge&label=REPOS%20P%C3%9ABLICOS&color=ff3cac" alt="Repositorios públicos" /></a>
+<a href="https://github.com/Achoui?tab=stars"><img src="https://img.shields.io/github/stars/Achoui?style=for-the-badge&label=ESTRELLAS&color=784ba0" alt="Estrellas recibidas" /></a>
+<a href="https://github.com/Achoui?tab=followers"><img src="https://img.shields.io/github/followers/Achoui?style=for-the-badge&label=SEGUIDORES&color=2b86c5" alt="Seguidores" /></a>
 
 <br />
 
